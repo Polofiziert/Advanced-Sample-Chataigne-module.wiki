@@ -1,5 +1,3 @@
-# Script Host and Utility API Reference
-
 This reference covers the `script` and `util` host objects registered in the public Chataigne source snapshot checked on 2026-11-09. It complements the copied scripting guide and does not guarantee availability in every Chataigne release.
 
 ## Source revisions and confidence
