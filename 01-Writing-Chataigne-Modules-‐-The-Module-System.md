@@ -1,4 +1,3 @@
-# Writing Chataigne Modules
 
 This guide covers general custom-module structure and authoring, independent of any particular device or protocol. It is based on the copied [Making your own Module reference](../Documentation/Chataign_Notion_Notes/Notion_MakingModules.md); consult the target Chataigne release for changes to accepted fields.
 
