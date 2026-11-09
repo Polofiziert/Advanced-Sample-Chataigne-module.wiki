@@ -12,7 +12,6 @@ The guide is based on a mixture of copied documentation, local experiments, and 
 4. [07_current_source_api_inventory.md](./07_current_source_api_inventory.md) — `script` and `util` methods registered in the checked public source.
 5. [03_javascript_engine_constraints.md](./03_javascript_engine_constraints.md) — supported-runtime evidence and compatibility cautions.
 6. [06_runtime_observations.md](./06_runtime_observations.md) — local object dumps, protocol-default observations, and unresolved crash triage; distinguish evidence from hypotheses.
-7. [04_grandma3_osc_notes.md](./04_grandma3_osc_notes.md) — **grandMA3-specific case study only**, not a general Chataigne API guide.
 
 ## Source map
 
