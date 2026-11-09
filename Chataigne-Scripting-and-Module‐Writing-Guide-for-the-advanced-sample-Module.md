@@ -1,4 +1,4 @@
-# Chataigne Scripting and Module-Writing Guide for the advanced sample Module
+
 
 This folder is a general developer guide to writing custom Chataigne modules and scripts. It aims to cover module structure, callbacks, host APIs, object APIs, runtime constraints, and practical authoring. The original source documents under `Documentation/` remain unchanged and contain copied reference detail and raw runtime observations.
 
