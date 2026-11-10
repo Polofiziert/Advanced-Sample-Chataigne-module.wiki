@@ -6,12 +6,12 @@ The guide is based on a mixture of copied documentation, local experiments, and 
 
 ## Recommended reading order
 
-1. [01_module_system.md](./01_module_system.md) — general module folder, `module.json`, data types, commands, scripts, and workflow.
-2. [02_script_api_reference.md](./02_script_api_reference.md) — script contexts, callback signatures, and protocol-specific `local` APIs.
-3. [05_api_catalog.md](./05_api_catalog.md) — Chataigne controllable, container, manager, automation, and command-link APIs.
-4. [07_current_source_api_inventory.md](./07_current_source_api_inventory.md) — `script` and `util` methods registered in the checked public source.
-5. [03_javascript_engine_constraints.md](./03_javascript_engine_constraints.md) — supported-runtime evidence and compatibility cautions.
-6. [06_runtime_observations.md](./06_runtime_observations.md) — local object dumps, protocol-default observations, and unresolved crash triage; distinguish evidence from hypotheses.
+1. [01_Module_System](./01-Writing-Chataigne-Modules-%E2%80%90-The-Module-System.md) — general module folder, `module.json`, data types, commands, scripts, and workflow.
+2. [02_Script_Api_Reference](./02-Chataigne-Script-API-Reference.md) — script contexts, callback signatures, and protocol-specific `local` APIs.
+3. [03-Chataigne-Object-API-Reference](./03-Chataigne-Object-API-Reference.md) — Chataigne controllable, container, manager, automation, and command-link APIs.
+4. [04-Script-Host-and-Utility-API-Reference](./04-Script-Host-and-Utility-API-Reference.md) — `script` and `util` methods registered in the checked public source.
+5. [05-JUCE---Chataigne-JavaScript-Engine-Notes](./05-JUCE---Chataigne-JavaScript-Engine-Notes.md) — supported-runtime evidence and compatibility cautions.
+6. [06-Runtime-Observations-and-Object-Dumps](./06-Runtime-Observations-and-Object-Dumps.md) — local object dumps, protocol-default observations, and unresolved crash triage; distinguish evidence from hypotheses.
 
 ## Source map
 
