@@ -6,12 +6,19 @@ The guide is based on a mixture of copied documentation, local experiments, and 
 
 ## Recommended reading order
 
-1. [01 Module System](./01-Writing-Chataigne-Modules-%E2%80%90-The-Module-System.md) — general module folder, `module.json`, data types, commands, scripts, and workflow.
-2. [02 Script Api Reference](./02-Chataigne-Script-API-Reference.md) — script contexts, callback signatures, and protocol-specific `local` APIs.
-3. [03 Object Api Reference](./03-Chataigne-Object-API-Reference.md) — Chataigne controllable, container, manager, automation, and command-link APIs.
-4. [04 Script Host and Utility Api Reference](./04-Script-Host-and-Utility-API-Reference.md) — `script` and `util` methods registered in the checked public source.
-5. [05 JUCE & Chataigne JavaScript-Engine Notes](./05-JUCE---Chataigne-JavaScript-Engine-Notes.md) — supported-runtime evidence and compatibility cautions.
-6. [06 Runtime Observations and Object Dumps](./06-Runtime-Observations-and-Object-Dumps.md) — local object dumps, protocol-default observations, and unresolved crash triage; distinguish evidence from hypotheses.
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/01-Writing-Chataigne-Modules-%E2%80%90-The-Module-System
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/02-Chataigne-Script-API-Reference
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/03-Chataigne-Object-API-Reference
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/04-Script-Host-and-Utility-API-Reference
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/05-JUCE---Chataigne-JavaScript-Engine-Notes
+https://github.com/Polofiziert/Advanced-Sample-Chataigne-module/wiki/06-Runtime-Observations-and-Object-Dumps
+
+1. [01 Module System](./01-Writing-Chataigne-Modules-%E2%80%90-The-Module-System) — general module folder, `module.json`, data types, commands, scripts, and workflow.
+2. [02 Script Api Reference](./02-Chataigne-Script-API-Reference) — script contexts, callback signatures, and protocol-specific `local` APIs.
+3. [03 Object Api Reference](./03-Chataigne-Object-API-Reference) — Chataigne controllable, container, manager, automation, and command-link APIs.
+4. [04 Script Host and Utility Api Reference](./04-Script-Host-and-Utility-API-Reference) — `script` and `util` methods registered in the checked public source.
+5. [05 JUCE & Chataigne JavaScript-Engine Notes](./05-JUCE---Chataigne-JavaScript-Engine-Notes) — supported-runtime evidence and compatibility cautions.
+6. [06 Runtime Observations and Object Dumps](./06-Runtime-Observations-and-Object-Dumps) — local object dumps, protocol-default observations, and unresolved crash triage; distinguish evidence from hypotheses.
 
 ## Source map
 
